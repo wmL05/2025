@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img {
+            width: 200px;
+            height: 200px;
+        }
+
+        .box {
+            width: 120px;
+            height: 100px;
+            background-color: pink;
+        }
+
+        .text {
+            width: 300px;
+        }
+
+        table {
+            width: 400px;
+            border-collapse: collapse;
+        }
+
+        tbody tr td {
+            border: 1px solid black;
+            line-height: 40px;
+        }
+
+        .mid {
+            text-align: center;
+        }
+
+        input,
+        textarea {
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>二级标题</h2>
+    <p>p标签</p>
+    <h3>三级标题</h3>
+    <p>下面是一张图片</p>
+    <img src="./erweima.png" alt=" ">
+    <div class="box">我是一个宽为120px，高为100px的粉色盒子</div>
+    <a href="https://www.baidu.com">点击链接跳转百度</a>
+    <ul>
+        <li>无</li>
+        <li>序</li>
+        <li>列</li>
+        <li>表</li>
+    </ul>
+    <hr />
+    <form>
+        <input type="text" class="text" value="宽300px的输入框" disabled="disabled">
+        <input type="submit" value="无用按钮" disabled="disabled">
+    </form>
+
+    <p>下面是一个宽为400px，每一行高为40px的表格</p>
+    <table>
+        <tbody>
+            <tr>
+                <td class="mid">用户名:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td class="mid">密码：</td>
+                <td>
+                    <input type="password">
+                </td>
+            </tr>
+            <tr>
+                <td class="mid" colspan="2">
+                    <input type="submit" value="提交">
+                    <input type="reset" value="重置">
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <form>
+        名字：<input type="text" placeholder="请输入用户名">
+        <br>
+        邮箱：<input type="email" placeholder="请输入邮箱">
+        <br>
+        性别：<input type="radio" name="gender">男
+        <input type="radio" name="gender" checked="checked">女
+        <br>
+        省份：<select name="province">
+            <option value="北京">北京</option>
+            <option value="上海">上海</option>
+            <option value="重庆">重庆</option>
+            <option value="天津">天津</option>
+            <option value="湖北">湖北</option>
+            <option value="湖南">湖南</option>
+            <option value="广东">广东</option>
+            <option value="四川">四川</option>
+            <option value="贵州">贵州</option>
+            <option value="云南">云南</option>
+            <option value="福建">福建</option>
+            <option value="台湾">台湾</option>
+            <option value="香港">香港</option>
+            <option value="澳门">澳门</option>
+            <option value="其他">其他</option>
+        </select>
+        <br>
+        爱好：<input type="checkbox" name="hobby">篮球
+        <input type="checkbox" name="hobby">足球
+        <input type="checkbox" name="hobby">乒乓球
+        <br>
+        留言：<textarea name="message" cols="30" rows="5"></textarea>
+    </form>
+</body>
+
+</html>

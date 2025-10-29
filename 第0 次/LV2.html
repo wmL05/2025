@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 600px;
+            height: 320px;
+            margin: auto;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            text-align: center;
+            background-color: #a4d8f7;
+        }
+
+        h2 {
+            margin: 0 0 20px;
+        }
+
+        .box1 {
+            width: 300px;
+            height: 100px;
+            border-radius: 10px;
+            margin: auto;
+            line-height: 100px;
+            background-color: #4a90e2;
+        }
+
+        p {
+            margin: 20px auto;
+            font-style: 14px;
+        }
+
+        #box2 {
+            width: 220px;
+            height: 80px;
+            border-radius: 10px;
+            background-color: #8fc9f3;
+            text-align: center;
+            line-height: 80px;
+            font-size: 14px;
+        }
+
+        .left {
+            float: left;
+        }
+
+        .right {
+            float: right;
+        }
+
+        .text {
+            display: inline-block;
+            width: 120px;
+            height: 80px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h2>二级标题居中显示</h2>
+        <div class="box1">垂直居中带圆角</div>
+        <p>上面的圆角框大小是 300px * 100px 的，且我和上下都相距 20px</p>
+        <div id="box2" class="left">我是 220px * 80px 的左护法</div>
+        <div class="text">整个蓝色大框是 600px * 320px的</div>
+        <div id="box2" class="right">我是 220px * 80px 的右护法</div>
+    </div>
+</body>
+
+</html>
